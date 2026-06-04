@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guardian Reader</string>
+    <string name="app_version">v1.0</string>
+    <string name="nav_header_author">par Hamayat Farooq</string>
+
+    <string name="drawer_open">Ouvrir le menu de navigation</string>
+    <string name="drawer_close">Fermer le menu de navigation</string>
+
+    <string name="title_home">Guardian Reader</string>
+    <string name="title_detail">Détails de l\'article</string>
+    <string name="title_bookmarks">Favoris</string>
+    <string name="title_reader">Lecteur</string>
+    <string name="title_settings">Paramètres</string>
+    <string name="title_about">À propos</string>
+
+    <string name="hint_search">Rechercher dans The Guardian</string>
+    <string name="btn_search">Rechercher</string>
+    <string name="btn_save">Ajouter aux favoris</string>
+    <string name="btn_open_app">Lire dans l\'application</string>
+    <string name="btn_open_browser">Ouvrir dans le navigateur</string>
+
+    <string name="label_section">Section</string>
+    <string name="label_link">Lien</string>
+
+    <string name="menu_help">Aide</string>
+    <string name="help_title">Comment utiliser cet écran</string>
+    <string name="help_generic">Utilisez la barre d\'outils et le menu de navigation pour passer d\'un écran à l\'autre.</string>
+    <string name="help_home">Saisissez un mot-clé et appuyez sur Rechercher pour trouver des articles du Guardian. Touchez un résultat pour voir ses détails. Utilisez le menu ou les icônes de la barre d\'outils pour accéder à vos favoris, aux paramètres et à l\'écran À propos.</string>
+    <string name="help_detail">Cet écran affiche le titre, la section et le lien de l\'article choisi. Ajoutez-le à vos favoris, lisez-le dans l\'application ou ouvrez-le dans le navigateur de votre appareil.</string>
+    <string name="help_bookmarks">Touchez un article enregistré pour le rouvrir. Appuyez longuement sur un article pour le supprimer; une barre d\'information permet d\'annuler la suppression.</string>
+    <string name="help_reader">L\'article est affiché dans un navigateur intégré. Utilisez le bouton de retour pour parcourir les pages.</string>
+    <string name="help_settings">Activez l\'interrupteur pour activer ou désactiver le mode sombre. Votre choix est conservé au prochain démarrage de l\'application.</string>
+    <string name="help_about">Cet écran affiche le nom de l\'application, l\'auteur et le numéro de version.</string>
+
+    <string name="msg_enter_term">Veuillez d\'abord saisir un terme de recherche.</string>
+    <string name="msg_result_count">%1$d articles trouvés.</string>
+    <string name="msg_load_error">Impossible de charger les articles. Vérifiez votre connexion et réessayez.</string>
+    <string name="msg_saved">Ajouté aux favoris.</string>
+    <string name="msg_already_saved">Cet article est déjà dans vos favoris.</string>
+    <string name="msg_deleted">Favori supprimé.</string>
+    <string name="msg_theme_saved">Préférence de thème enregistrée.</string>
+    <string name="action_undo">Annuler</string>
+
+    <string name="empty_results">Aucun article pour l\'instant. Lancez une recherche ci-dessus.</string>
+    <string name="empty_bookmarks">Vous n\'avez pas encore d\'articles enregistrés.</string>
+    <string name="story_meta_format">%1$s \u00b7 %2$s</string>
+    <string name="setting_dark">Mode sombre</string>
+
+    <string name="about_body">Guardian Reader %1$s\n\nAuteur : Hamayat Farooq\n\nRecherchez des articles du journal The Guardian, lisez-les dans un navigateur intégré ou dans celui de votre appareil, et conservez une liste d\'articles favoris qui persiste entre les lancements.\n\nConçu pour le projet final Android en tant qu\'application à auteur unique.</string>
+</resources>

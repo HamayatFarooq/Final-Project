@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="guardian_navy">#052962</color>
+    <color name="guardian_navy_dark">#041C45</color>
+    <color name="guardian_blue">#0084C6</color>
+    <color name="guardian_yellow">#FFE500</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
